@@ -20,7 +20,9 @@ npm run build   # static build in dist/
 
 Key 3D assets (survivor, infected, supply crate, watchtower, wrecked vehicle,
 barricade, campfire, dead tree) were generated with Meshy AI (free plan,
-Meshy 6 Lite) from text prompts via image-to-3D, decimated to game-ready
+Meshy 6 Lite) via image-to-3D from AI-generated concept images
+(`concept-images/`; the crate's concept came from Meshy's own image step),
+decimated to game-ready
 triangle budgets (`scripts/optimize-assets.mjs`), and finished with custom
 flat-color materials and lighting in Three.js. Game design, code, enemy AI,
 missions, UI and demo video are original work by Tarik Junior.

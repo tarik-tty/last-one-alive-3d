@@ -1,3 +1,4 @@
 node_modules/
 dist/
 assets-raw/
+concept-images/*.webp

@@ -4,7 +4,7 @@
 // `height` = target world height in metres; loader normalizes scale/grounding.
 export const HERO_ASSETS = [
   { name: 'survivor', file: 'assets/survivor.glb', height: 1.8, color: 0xb3392e, role: 'player' },
-  { name: 'infected', file: 'assets/infected.glb', height: 1.8, color: 0x8a9478, role: 'enemy' },
+  { name: 'infected', file: 'assets/infected.glb', height: 1.8, color: 0x8a9478, role: 'enemy', position: [-3, 0, -4.5], rotationY: 0.5 },
   { name: 'crate', file: 'assets/crate.glb', height: 0.9, color: 0xa9743f, role: 'prop', position: [2.5, 0, -2] },
   { name: 'watchtower', file: 'assets/watchtower.glb', height: 7, color: 0x7a5c3e, role: 'prop', position: [-9, 0, -10] },
   { name: 'vehicle', file: 'assets/vehicle.glb', height: 1.9, color: 0x5d6d7a, role: 'prop', position: [8, 0, -7], rotationY: 0.6 },
