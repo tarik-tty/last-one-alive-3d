@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LAST ONE ALIVE 3D</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0e14; }
+      #app { position: fixed; inset: 0; }
+      #hud {
+        position: fixed; top: 16px; left: 16px; color: #f5f0e6;
+        font-family: system-ui, sans-serif; pointer-events: none;
+        text-shadow: 0 1px 4px rgba(0,0,0,.7);
+      }
+      #hud h1 { margin: 0; font-size: 22px; letter-spacing: 2px; }
+      #hud p { margin: 4px 0 0; font-size: 13px; opacity: .85; }
+      #credit {
+        position: fixed; right: 12px; bottom: 10px; color: #f5f0e6;
+        font-family: system-ui, sans-serif; font-size: 11px; opacity: .6;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <h1>LAST ONE ALIVE 3D</h1>
+      <p id="status">Loading…</p>
+    </div>
+    <div id="credit">3D assets generated with Meshy AI (CC BY 4.0) · Game by Tarik Junior</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
