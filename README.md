@@ -36,6 +36,9 @@ ship in `public/assets/`.
 - Dec 20, 2026: rules re-verified, free Meshy account, test-asset GLB gate
   passed, December hero asset set, Three.js scaffold.
 - Dec 21–27: playable prototype — movement, camera, arena, enemy AI, day/night.
+  DONE Dec 26: infected FSM (spawn/chase/attack/stunned), shove, health +
+  damage feedback, crate scavenging, day/night waves scaling by day, HUD,
+  game over + restart, touch joystick + SHOVE button, synth sound effects.
 - Dec 28–Jan 3: missions 1–3, crafting-lite, HUD, sound.
 - Jan 1–4: January credit reset — second asset set (boss/props).
 - Jan 4–10: polish, cover art, 60–90s demo video, workflow declaration.
